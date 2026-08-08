@@ -1,0 +1,2362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DV Group | Business Solutions, Procurement &amp; Cross-Border Sourcing</title>
+    <meta name="description" content="DV Group provides professional procurement, Kenya–DRC cross-border sourcing, data services, administrative support, AI data services, research, and business documentation.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="DV Group | Business Solutions, Procurement &amp; Cross-Border Sourcing">
+    <meta property="og:description" content="Professional procurement, Kenya–DRC cross-border sourcing, data services, administrative support, AI data services, research, and business documentation.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourusername.github.io/dv-group/">
+    <meta property="og:image" content="https://yourusername.github.io/dv-group/dv.png">
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "DV Group",
+        "description": "Business Solutions Company providing procurement, cross-border sourcing, data services, and administrative support.",
+        "url": "https://yourusername.github.io/dv-group/",
+        "logo": "https://yourusername.github.io/dv-group/dv.png",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "Customer Service",
+            "availableLanguage": ["English", "French"]
+        }
+    }
+    </script>
+    
+    <link rel="canonical" href="https://yourusername.github.io/dv-group/">
+    
+    <style>
+        /* ==========================================
+           CSS VARIABLES - Design System
+           ========================================== */
+        :root {
+            /* Colors */
+            --primary: #0a1a2f;
+            --primary-dark: #050d17;
+            --secondary: #1a4b7a;
+            --accent: #c9a85b;
+            --accent-light: #e8d5a3;
+            --background: #ffffff;
+            --surface: #f8f9fa;
+            --text: #1a1a1a;
+            --text-muted: #6b7280;
+            --border: #e5e7eb;
+            --success: #10b981;
+            --error: #ef4444;
+            
+            /* Shadows */
+            --shadow-sm: 0 2px 8px rgba(0,0,0,0.04);
+            --shadow-md: 0 10px 40px rgba(0,0,0,0.08);
+            --shadow-lg: 0 20px 60px rgba(0,0,0,0.12);
+            --shadow-xl: 0 30px 80px rgba(0,0,0,0.16);
+            
+            /* Border Radius */
+            --radius-sm: 4px;
+            --radius-md: 8px;
+            --radius-lg: 16px;
+            --radius-full: 9999px;
+            
+            /* Transitions */
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            
+            /* Typography */
+            --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --max-width: 1200px;
+            --header-height: 90px;
+        }
+
+        /* ==========================================
+           RESET & BASE
+           ========================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            font-family: var(--font);
+            color: var(--text);
+            background: var(--background);
+            line-height: 1.6;
+            padding-top: var(--header-height);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ==========================================
+           SKIP LINK
+           ========================================== */
+        .skip-link {
+            position: absolute;
+            top: -9999px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary);
+            color: #fff;
+            padding: 12px 24px;
+            border-radius: 0 0 var(--radius-md) var(--radius-md);
+            z-index: 10000;
+            font-weight: 600;
+        }
+        .skip-link:focus {
+            top: 0;
+        }
+
+        /* ==========================================
+           TYPOGRAPHY
+           ========================================== */
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 6vw, 4.2rem);
+        }
+        h2 {
+            font-size: clamp(1.8rem, 4vw, 3rem);
+        }
+        h3 {
+            font-size: clamp(1.2rem, 2vw, 1.6rem);
+        }
+        h4 {
+            font-size: 1.1rem;
+        }
+
+        .section-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .text-muted {
+            color: var(--text-muted);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .text-accent {
+            color: var(--accent);
+        }
+
+        /* ==========================================
+           BUTTONS
+           ========================================== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 32px;
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            background: var(--primary);
+            color: #fff;
+            min-height: 52px;
+            position: relative;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        
+        .btn:active {
+            transform: translateY(0);
+        }
+        
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+        }
+        .btn-primary:hover {
+            background: var(--secondary);
+            box-shadow: 0 12px 30px rgba(10, 26, 47, 0.25);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+        .btn-outline:hover {
+            background: var(--primary);
+            color: #fff;
+            box-shadow: 0 12px 30px rgba(10, 26, 47, 0.25);
+        }
+        
+        .btn-accent {
+            background: var(--accent);
+            color: var(--primary-dark);
+        }
+        .btn-accent:hover {
+            background: var(--accent-light);
+            box-shadow: 0 12px 30px rgba(201, 168, 91, 0.35);
+        }
+        
+        .btn-light {
+            background: #fff;
+            color: var(--primary);
+        }
+        .btn-light:hover {
+            background: var(--surface);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn-outline-light {
+            background: transparent;
+            color: #fff;
+            border: 2px solid rgba(255, 255, 255, 0.4);
+        }
+        .btn-outline-light:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.6);
+        }
+        
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none !important;
+        }
+        
+        /* Button loading state */
+        .btn.loading {
+            padding-right: 48px;
+        }
+        .btn.loading::after {
+            content: '';
+            position: absolute;
+            right: 16px;
+            top: 50%;
+            width: 20px;
+            height: 20px;
+            margin-top: -10px;
+            border: 3px solid rgba(255,255,255,0.3);
+            border-top-color: #fff;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+        .btn-accent.loading::after {
+            border: 3px solid rgba(10,26,47,0.2);
+            border-top-color: var(--primary-dark);
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* ==========================================
+           HEADER
+           ========================================== */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 16px 0;
+            transition: var(--transition);
+            background: transparent;
+            height: var(--header-height);
+        }
+        
+        .header.scrolled {
+            background: rgba(255,255,255,0.98);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: var(--shadow-sm);
+            padding: 10px 0;
+        }
+        
+        .header .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 100%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0;
+        }
+        
+        .logo img {
+            height: 96px;
+            width: auto;
+            transition: var(--transition);
+        }
+        
+        .header.scrolled .logo img {
+            height: 80px;
+        }
+        
+        .logo-text {
+            font-size: 1.4rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            color: var(--primary);
+            line-height: 1;
+        }
+        
+        .logo-text .tagline {
+            font-size: 0.55rem;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            color: var(--text-muted);
+            display: block;
+            margin-top: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            transition: var(--transition);
+            position: relative;
+            padding: 4px 0;
+        }
+        
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--primary);
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: var(--transition);
+        }
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            margin-left: 8px;
+        }
+        .nav-cta .btn {
+            padding: 10px 24px;
+            font-size: 0.85rem;
+            min-height: 42px;
+        }
+
+        /* Mobile Menu */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+            border-radius: var(--radius-sm);
+            min-width: 44px;
+            min-height: 44px;
+            align-items: center;
+            justify-content: center;
+        }
+        .hamburger:hover {
+            background: var(--surface);
+        }
+        .hamburger:focus-visible {
+            outline: 3px solid var(--accent);
+            outline-offset: 2px;
+        }
+        
+        .hamburger span {
+            display: block;
+            width: 28px;
+            height: 2.5px;
+            background: var(--primary);
+            transition: var(--transition);
+            border-radius: 2px;
+        }
+        .hamburger.open span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        .hamburger.open span:nth-child(2) {
+            opacity: 0;
+            transform: scaleX(0);
+        }
+        .hamburger.open span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        @media (max-width: 992px) {
+            .hamburger {
+                display: flex;
+            }
+            
+            .logo img {
+                height: 80px;
+            }
+            
+            .header.scrolled .logo img {
+                height: 64px;
+            }
+            
+            .nav-links {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: rgba(255,255,255,0.98);
+                backdrop-filter: blur(12px);
+                -webkit-backdrop-filter: blur(12px);
+                flex-direction: column;
+                padding: 32px 24px;
+                gap: 20px;
+                box-shadow: var(--shadow-lg);
+                transform: translateY(-120%);
+                opacity: 0;
+                transition: var(--transition);
+                pointer-events: none;
+                border-top: 1px solid var(--border);
+            }
+            
+            .nav-links.open {
+                transform: translateY(0);
+                opacity: 1;
+                pointer-events: all;
+            }
+            
+            .nav-links a {
+                font-size: 1.1rem;
+                width: 100%;
+                padding: 8px 0;
+            }
+            
+            .nav-cta {
+                margin-left: 0;
+                width: 100%;
+            }
+            .nav-cta .btn {
+                width: 100%;
+                text-align: center;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo img {
+                height: 64px;
+            }
+            
+            .header.scrolled .logo img {
+                height: 56px;
+            }
+        }
+
+        /* ==========================================
+           HERO - with logo background
+           ========================================== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 80px 0 60px;
+            background: linear-gradient(165deg, var(--primary-dark) 0%, var(--primary) 60%, #0d2b4a 100%);
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* Logo watermark background in hero */
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80%;
+            height: 80%;
+            background-image: url('dv.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            opacity: 0.06;
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        /* Subtle gradient overlay */
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at 30% 50%, rgba(10,26,47,0.3) 0%, transparent 70%);
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        .hero .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-content h1 {
+            margin-bottom: 16px;
+        }
+        
+        .hero-content h1 .highlight {
+            color: var(--accent);
+        }
+        
+        .hero-content .subtitle {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 16px;
+            letter-spacing: 0.02em;
+        }
+        
+        .hero-content p {
+            font-size: 1.05rem;
+            color: rgba(255,255,255,0.75);
+            max-width: 540px;
+            margin-bottom: 32px;
+            line-height: 1.8;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .hero-buttons .btn {
+            padding: 16px 36px;
+        }
+
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .hero-graphic {
+            width: 100%;
+            max-width: 480px;
+            aspect-ratio: 1;
+            background: rgba(255,255,255,0.04);
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255,255,255,0.06);
+            position: relative;
+            padding: 40px;
+            backdrop-filter: blur(10px);
+        }
+        
+        /* Small logo icon in the graphic */
+        .hero-graphic .mini-logo {
+            width: 120px;
+            height: 120px;
+            background-image: url('dv.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            opacity: 0.12;
+            position: absolute;
+            top: 10px;
+            right: 10px;
+        }
+        
+        .hero-graphic .country-pair {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            font-size: 1.6rem;
+            font-weight: 600;
+            z-index: 1;
+        }
+        
+        .hero-graphic .country-pair .arrow {
+            color: var(--accent);
+            font-size: 2rem;
+        }
+        
+        .hero-graphic .tag {
+            margin-top: 24px;
+            background: rgba(201,168,91,0.15);
+            padding: 8px 20px;
+            border-radius: var(--radius-full);
+            font-size: 0.8rem;
+            color: var(--accent);
+            letter-spacing: 0.05em;
+            border: 1px solid rgba(201,168,91,0.2);
+        }
+        
+        .hero-graphic .small-text {
+            font-size: 0.7rem;
+            color: rgba(255,255,255,0.4);
+            margin-top: 16px;
+            letter-spacing: 0.1em;
+        }
+
+        @media (max-width: 992px) {
+            .hero .container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .hero-content p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .hero-buttons {
+                justify-content: center;
+            }
+            .hero-graphic {
+                max-width: 320px;
+                padding: 24px;
+            }
+            .hero-graphic .country-pair {
+                font-size: 1.2rem;
+                gap: 12px;
+            }
+            .hero::before {
+                width: 90%;
+                height: 50%;
+                opacity: 0.05;
+            }
+            .hero-graphic .mini-logo {
+                width: 80px;
+                height: 80px;
+                top: 8px;
+                right: 8px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 60px 0 40px;
+                min-height: auto;
+            }
+            .hero-graphic {
+                max-width: 260px;
+                padding: 20px;
+            }
+            .hero-graphic .country-pair {
+                font-size: 1rem;
+                gap: 8px;
+            }
+            .hero-graphic .mini-logo {
+                width: 60px;
+                height: 60px;
+                top: 6px;
+                right: 6px;
+            }
+            .hero::before {
+                width: 100%;
+                height: 40%;
+                opacity: 0.04;
+            }
+        }
+
+        /* ==========================================
+           TRUST STRIP
+           ========================================== */
+        .trust-strip {
+            padding: 32px 0;
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .trust-strip .container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-muted);
+        }
+        
+        .trust-item .icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            background: rgba(201,168,91,0.1);
+            border-radius: 50%;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        
+        @media (max-width: 768px) {
+            .trust-strip .container {
+                justify-content: center;
+                gap: 12px;
+            }
+            .trust-item {
+                font-size: 0.8rem;
+            }
+            .trust-item .icon {
+                width: 24px;
+                height: 24px;
+                font-size: 0.9rem;
+            }
+        }
+
+        /* ==========================================
+           SECTION BASE
+           ========================================== */
+        section {
+            padding: 80px 0;
+        }
+        section:nth-child(even) {
+            background: var(--surface);
+        }
+        
+        .section-title {
+            margin-bottom: 12px;
+        }
+        
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 640px;
+            margin-bottom: 48px;
+        }
+        .section-subtitle.center {
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+
+        /* ==========================================
+           ABOUT
+           ========================================== */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .about-text p {
+            margin-bottom: 16px;
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+        .about-text .btn {
+            margin-top: 12px;
+        }
+        
+        .about-visual {
+            background: var(--primary);
+            border-radius: var(--radius-md);
+            padding: 48px;
+            color: #fff;
+            min-height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .about-visual h3 {
+            color: var(--accent);
+            margin-bottom: 12px;
+        }
+        
+        .about-visual p {
+            color: rgba(255,255,255,0.7);
+        }
+        
+        .about-visual .values-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+        
+        .about-visual .values-list span {
+            background: rgba(255,255,255,0.08);
+            padding: 6px 16px;
+            border-radius: var(--radius-full);
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+            .about-visual {
+                padding: 32px;
+                min-height: auto;
+            }
+        }
+
+        /* ==========================================
+           CROSS-BORDER
+           ========================================== */
+        #cross-border {
+            background: var(--primary-dark);
+            color: #fff;
+        }
+        #cross-border .section-label {
+            color: var(--accent);
+        }
+        #cross-border .section-subtitle {
+            color: rgba(255,255,255,0.6);
+        }
+        
+        .cross-border-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .cross-border-visual {
+            background: rgba(255,255,255,0.04);
+            border-radius: var(--radius-md);
+            padding: 40px;
+            border: 1px solid rgba(255,255,255,0.06);
+        }
+        
+        .cb-flow {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            align-items: center;
+        }
+        
+        .cb-flow .node {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 10px 20px;
+            background: rgba(255,255,255,0.05);
+            border-radius: var(--radius-full);
+            font-weight: 500;
+            width: 100%;
+            max-width: 320px;
+            justify-content: center;
+        }
+        
+        .cb-flow .node .flag {
+            font-size: 1.6rem;
+        }
+        
+        .cb-flow .arrow-line {
+            color: var(--accent);
+            font-size: 1.4rem;
+        }
+        
+        .cb-flow .node.center {
+            background: rgba(201,168,91,0.12);
+            border: 1px solid rgba(201,168,91,0.2);
+            color: var(--accent);
+        }
+        
+        .cb-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 24px;
+        }
+        
+        .cb-features span {
+            background: rgba(255,255,255,0.04);
+            padding: 8px 16px;
+            border-radius: var(--radius-sm);
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.7);
+        }
+        
+        .cross-border-content .btn {
+            margin-top: 16px;
+        }
+        
+        @media (max-width: 768px) {
+            .cross-border-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+            .cb-features {
+                grid-template-columns: 1fr;
+            }
+            .cross-border-visual {
+                padding: 24px;
+            }
+        }
+
+        /* ==========================================
+           SERVICES
+           ========================================== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        
+        .service-card {
+            background: #fff;
+            border-radius: var(--radius-md);
+            padding: 32px;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            border: 1px solid var(--border);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--accent);
+        }
+        
+        .service-card .icon {
+            font-size: 2rem;
+            margin-bottom: 12px;
+            display: inline-block;
+        }
+        
+        .service-card h3 {
+            margin-bottom: 8px;
+            font-size: 1.2rem;
+        }
+        
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 16px;
+            line-height: 1.6;
+        }
+        
+        .service-card .btn {
+            padding: 10px 24px;
+            font-size: 0.85rem;
+            min-height: 44px;
+        }
+        
+        @media (max-width: 992px) {
+            .services-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media (max-width: 600px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            .service-card {
+                padding: 24px;
+            }
+        }
+
+        /* ==========================================
+           HOW IT WORKS
+           ========================================== */
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+            position: relative;
+        }
+        
+        .steps::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 10%;
+            right: 10%;
+            height: 2px;
+            background: var(--border);
+            z-index: 0;
+        }
+        
+        .step {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .step .number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: #fff;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+        }
+        
+        .step h4 {
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+        
+        .step p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+        
+        @media (max-width: 992px) {
+            .steps {
+                grid-template-columns: 1fr 1fr 1fr;
+                gap: 30px;
+            }
+            .steps::before {
+                display: none;
+            }
+        }
+        @media (max-width: 600px) {
+            .steps {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+        }
+
+        /* ==========================================
+           WHO WE SERVE
+           ========================================== */
+        .serve-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 24px;
+        }
+        
+        .serve-item {
+            background: #fff;
+            padding: 24px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border);
+            text-align: center;
+            transition: var(--transition);
+        }
+        
+        .serve-item:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--accent);
+        }
+        
+        .serve-item h4 {
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+        
+        .serve-item p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+        
+        @media (max-width: 992px) {
+            .serve-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .serve-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .serve-item {
+                padding: 16px;
+            }
+        }
+
+        /* ==========================================
+           WHY US
+           ========================================== */
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+        
+        .why-item {
+            background: #fff;
+            padding: 24px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border);
+            transition: var(--transition);
+            text-align: center;
+        }
+        
+        .why-item:hover {
+            box-shadow: var(--shadow-md);
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+        
+        .why-item .icon {
+            font-size: 1.6rem;
+            margin-bottom: 8px;
+        }
+        
+        .why-item h4 {
+            font-size: 1rem;
+            margin-bottom: 4px;
+        }
+        
+        .why-item p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+        
+        @media (max-width: 992px) {
+            .why-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media (max-width: 500px) {
+            .why-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ==========================================
+           PHILOSOPHY & VALUES
+           ========================================== */
+        .philosophy-content {
+            max-width: 720px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .philosophy-content p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            line-height: 1.8;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-top: 40px;
+        }
+        
+        .value-block {
+            background: #fff;
+            padding: 28px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border);
+            text-align: center;
+            transition: var(--transition);
+        }
+        
+        .value-block:hover {
+            box-shadow: var(--shadow-md);
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+        
+        .value-block .icon {
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+        
+        .value-block h4 {
+            font-size: 1rem;
+            margin-bottom: 4px;
+        }
+        
+        .value-block p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+        
+        @media (max-width: 992px) {
+            .values-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media (max-width: 500px) {
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+            .value-block {
+                padding: 20px;
+            }
+        }
+
+        /* ==========================================
+           FINAL CTA
+           ========================================== */
+        .cta-section {
+            background: var(--primary-dark);
+            color: #fff;
+            text-align: center;
+            padding: 80px 0;
+        }
+        
+        .cta-section h2 {
+            margin-bottom: 12px;
+        }
+        
+        .cta-section p {
+            color: rgba(255,255,255,0.7);
+            max-width: 560px;
+            margin: 0 auto 32px;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+        
+        .cta-section .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
+        }
+
+        @media (max-width: 600px) {
+            .cta-section {
+                padding: 60px 0;
+            }
+        }
+
+        /* ==========================================
+           CONTACT
+           ========================================== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+        
+        .contact-info p {
+            color: var(--text-muted);
+            margin-bottom: 24px;
+            font-size: 1.05rem;
+        }
+        
+        .contact-info .detail {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+        }
+        
+        .contact-info .detail .icon {
+            font-size: 1.2rem;
+            width: 24px;
+            flex-shrink: 0;
+        }
+
+        .contact-form {
+            background: #fff;
+            padding: 40px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border);
+        }
+        
+        .contact-form .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .contact-form label {
+            display: block;
+            font-weight: 500;
+            font-size: 0.9rem;
+            margin-bottom: 4px;
+        }
+        
+        .contact-form label .required {
+            color: var(--error);
+        }
+        
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid var(--border);
+            border-radius: var(--radius-md);
+            font-family: var(--font);
+            font-size: 1rem;
+            transition: var(--transition);
+            background: var(--surface);
+            color: var(--text);
+        }
+        
+        .contact-form input:focus,
+        .contact-form select:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: #fff;
+            box-shadow: 0 0 0 4px rgba(10,26,47,0.06);
+        }
+        
+        .contact-form input.error,
+        .contact-form select.error,
+        .contact-form textarea.error {
+            border-color: var(--error);
+            background: #fef6f6;
+        }
+        
+        .contact-form input.error:focus,
+        .contact-form select.error:focus,
+        .contact-form textarea.error:focus {
+            box-shadow: 0 0 0 4px rgba(239,68,68,0.1);
+        }
+        
+        .contact-form textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .contact-form .error-text {
+            color: var(--error);
+            font-size: 0.8rem;
+            margin-top: 4px;
+            display: block;
+        }
+        
+        .contact-form .btn {
+            width: 100%;
+            padding: 16px;
+            font-size: 1rem;
+        }
+
+        .form-message {
+            padding: 20px 24px;
+            border-radius: var(--radius-md);
+            margin-bottom: 24px;
+            display: none;
+        }
+        
+        .form-message.success {
+            display: block;
+            background: #d1fae5;
+            color: #065f46;
+            border: 1px solid #a7f3d0;
+        }
+        
+        .form-message.error {
+            display: block;
+            background: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #fca5a5;
+        }
+        
+        @media (max-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+        }
+        @media (max-width: 600px) {
+            .contact-form {
+                padding: 24px;
+            }
+        }
+
+        /* ==========================================
+           FOOTER
+           ========================================== */
+        .footer {
+            background: var(--primary-dark);
+            color: rgba(255,255,255,0.7);
+            padding: 60px 0 24px;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-brand .logo {
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+        
+        .footer-brand .logo img {
+            height: 96px;
+            width: auto;
+        }
+        
+        .footer-brand p {
+            font-size: 0.9rem;
+            max-width: 320px;
+            line-height: 1.6;
+        }
+        
+        .footer h4 {
+            color: #fff;
+            font-size: 1rem;
+            margin-bottom: 12px;
+        }
+        
+        .footer ul {
+            list-style: none;
+        }
+        
+        .footer ul li {
+            margin-bottom: 6px;
+        }
+        
+        .footer ul a {
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+        
+        .footer ul a:hover {
+            color: var(--accent);
+        }
+        
+        .footer .bottom {
+            border-top: 1px solid rgba(255,255,255,0.06);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 0.85rem;
+        }
+        
+        .footer .bottom a {
+            margin-left: 16px;
+            transition: var(--transition);
+        }
+        
+        .footer .bottom a:hover {
+            color: var(--accent);
+        }
+        
+        .footer .bottom .credit {
+            color: rgba(255,255,255,0.4);
+            font-size: 0.8rem;
+        }
+        
+        .footer .bottom .credit strong {
+            color: rgba(255,255,255,0.6);
+            font-weight: 600;
+        }
+        
+        @media (max-width: 992px) {
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .footer-brand .logo img {
+                height: 80px;
+            }
+        }
+        @media (max-width: 600px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+            .footer .bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+            .footer .bottom a {
+                margin: 0 8px;
+            }
+            .footer-brand .logo img {
+                height: 64px;
+            }
+        }
+
+        /* ==========================================
+           ANIMATIONS
+           ========================================== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), 
+                        transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+            .btn {
+                transition: none;
+            }
+            .service-card {
+                transition: none;
+            }
+        }
+
+        /* ==========================================
+           UTILITY CLASSES
+           ========================================== */
+        .mt-16 { margin-top: 16px; }
+        .mt-24 { margin-top: 24px; }
+        .mt-32 { margin-top: 32px; }
+        .mb-16 { margin-bottom: 16px; }
+        .mb-24 { margin-bottom: 24px; }
+        .mb-32 { margin-bottom: 32px; }
+        
+        /* ==========================================
+           RESPONSIVE BREAKPOINTS
+           ========================================== */
+        @media (max-width: 768px) {
+            section {
+                padding: 60px 0;
+            }
+            .hero {
+                padding: 40px 0;
+                min-height: auto;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 16px;
+            }
+            .hero-buttons .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <!-- ==========================================
+    HEADER
+    ========================================== -->
+    <header class="header" id="header" role="banner">
+        <div class="container">
+            <a href="#home" class="logo" aria-label="DV Group Home">
+                <img src="dv.png" alt="DV Group Logo">
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main navigation">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#cross-border">Kenya ↔ DRC</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#why-us">Why Us</a>
+                <a href="#contact" class="nav-cta"><span class="btn btn-accent">Request a Service</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==========================================
+    MAIN CONTENT
+    ========================================== -->
+    <main id="main-content">
+
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Business Solutions That <span class="highlight">Move Your Business Forward</span></h1>
+                    <div class="subtitle">Procurement. Cross-Border Sourcing. Business Support. Data. Documentation.</div>
+                    <p>DV Group helps businesses, entrepreneurs, organisations, and institutions operate more efficiently by providing practical business solutions designed around their real operational needs.</p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-accent">Explore Our Services</a>
+                        <a href="#contact" class="btn btn-outline-light">Request a Service</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-graphic">
+                        <div class="mini-logo"></div>
+                        <div class="country-pair">
+                            <span>🇰🇪 Kenya</span>
+                            <span class="arrow">↕</span>
+                            <span>🇨🇩 DRC</span>
+                        </div>
+                        <div class="tag">Cross-Border Procurement</div>
+                        <div class="small-text">DV GROUP — Building Solutions</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TRUST STRIP ===== -->
+        <div class="trust-strip">
+            <div class="container">
+                <span class="trust-item">
+                    <span class="icon">⚙️</span>
+                    Professional Support
+                </span>
+                <span class="trust-item">
+                    <span class="icon">📋</span>
+                    Transparent Processes
+                </span>
+                <span class="trust-item">
+                    <span class="icon">🌍</span>
+                    Cross-Border Expertise
+                </span>
+                <span class="trust-item">
+                    <span class="icon">🔒</span>
+                    Confidential Handling
+                </span>
+                <span class="trust-item">
+                    <span class="icon">🤝</span>
+                    Client-Focused
+                </span>
+            </div>
+        </div>
+
+        <!-- ===== ABOUT ===== -->
+        <section id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text reveal">
+                        <span class="section-label">About DV Group</span>
+                        <h2>Practical Solutions. Professional Execution. Lasting Value.</h2>
+                        <p>DV Group is a modern Business Solutions Company dedicated to providing practical, reliable, and professional solutions that simplify business operations and improve organisational efficiency.</p>
+                        <p>Our services combine procurement support, cross-border sourcing, data services, administrative assistance, business research, and professional documentation.</p>
+                        <p>Founded on the principles of <strong>Integrity, Excellence, Innovation, and Trust</strong>, DV Group is committed to building long-term relationships and delivering solutions that create value beyond individual projects.</p>
+                        <a href="#philosophy" class="btn btn-primary mt-16">Learn More About DV Group</a>
+                    </div>
+                    <div class="about-visual reveal">
+                        <h3>Built on Principles</h3>
+                        <p>We believe lasting success is built on strong principles, disciplined execution, and meaningful relationships.</p>
+                        <div class="values-list">
+                            <span>Integrity</span>
+                            <span>Excellence</span>
+                            <span>Innovation</span>
+                            <span>Trust</span>
+                            <span>Professionalism</span>
+                            <span>Reliability</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CROSS-BORDER ===== -->
+        <section id="cross-border">
+            <div class="container">
+                <div class="cross-border-grid">
+                    <div class="cross-border-visual reveal">
+                        <div class="cb-flow">
+                            <div class="node"><span class="flag">🇰🇪</span> KENYA</div>
+                            <div class="arrow-line">↓</div>
+                            <div class="node center">DV GROUP</div>
+                            <div class="arrow-line">↓</div>
+                            <div class="node"><span class="flag">🇨🇩</span> DRC</div>
+                        </div>
+                        <div class="cb-features">
+                            <span>Supplier Identification</span>
+                            <span>Product Sourcing</span>
+                            <span>Quotation Requests</span>
+                            <span>Quotation Comparison</span>
+                            <span>Supplier Communication</span>
+                            <span>Purchasing Coordination</span>
+                            <span>Product Verification</span>
+                            <span>Procurement Documentation</span>
+                        </div>
+                    </div>
+                    <div class="cross-border-content reveal">
+                        <span class="section-label">Kenya ↔ DRC</span>
+                        <h2>Connecting Businesses Across Borders</h2>
+                        <div class="section-subtitle" style="color:rgba(255,255,255,0.6);">Source With Confidence. Procure With Clarity.</div>
+                        <p style="color:rgba(255,255,255,0.7);">DV Group provides cross-border procurement and sourcing support between Kenya and the Democratic Republic of the Congo.</p>
+                        <p style="color:rgba(255,255,255,0.5);">If you are in the DRC looking to purchase products from Kenya, or in Kenya looking to source products from the DRC, DV Group helps simplify the procurement process by supporting supplier identification, quotation requests, purchasing coordination, product verification, and communication.</p>
+                        <a href="#contact" class="btn btn-accent mt-16">Request Cross-Border Assistance</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SERVICES ===== -->
+        <section id="services">
+            <div class="container">
+                <div class="text-center reveal">
+                    <span class="section-label">Our Services</span>
+                    <h2>Business support designed around real operational needs.</h2>
+                    <p class="section-subtitle center">From procurement to data, administration to research — we provide practical solutions.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card reveal">
+                        <div class="icon">📦</div>
+                        <h3>Procurement Support Services</h3>
+                        <p>Supplier sourcing, identification, quotation requests, analysis, purchasing support, documentation, and process improvement.</p>
+                        <a href="#contact" class="btn btn-primary">Request Procurement Support</a>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="icon">🌍</div>
+                        <h3>Cross-Border Procurement &amp; Sourcing</h3>
+                        <p>Support between Kenya and the DRC — supplier identification, quotations, purchasing coordination, verification, and communication.</p>
+                        <a href="#contact" class="btn btn-primary">Explore Cross-Border Support</a>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="icon">📊</div>
+                        <h3>Data Entry &amp; Data Management</h3>
+                        <p>Accurate, secure, and confidential data entry, database updating, verification, spreadsheet management, digitisation, and record organisation.</p>
+                        <a href="#contact" class="btn btn-primary">Request Data Services</a>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="icon">🤖</div>
+                        <h3>Data Annotation &amp; AI Support</h3>
+                        <p>Support for AI and Machine Learning projects through professional data annotation, labelling, dataset preparation, and project-specific support.</p>
+                        <a href="#contact" class="btn btn-primary">Discuss an AI Data Project</a>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="icon">🧑‍💻</div>
+                        <h3>Administrative &amp; Virtual Assistance</h3>
+                        <p>Email management, scheduling, internet research, document preparation, file organisation, customer support assistance, and more.</p>
+                        <a href="#contact" class="btn btn-primary">Request Administrative Support</a>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="icon">📝</div>
+                        <h3>Business Research &amp; Documentation</h3>
+                        <p>Business research, procurement reports, operational documentation, business reports, presentations, and professional document preparation.</p>
+                        <a href="#contact" class="btn btn-primary">Request Research Support</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== HOW IT WORKS ===== -->
+        <section id="how-it-works">
+            <div class="container">
+                <div class="text-center reveal">
+                    <span class="section-label">How It Works</span>
+                    <h2>Simple Process. Professional Support.</h2>
+                </div>
+                <div class="steps">
+                    <div class="step reveal">
+                        <div class="number">01</div>
+                        <h4>Submit Your Request</h4>
+                        <p>Tell us what you need and provide the relevant requirements.</p>
+                    </div>
+                    <div class="step reveal">
+                        <div class="number">02</div>
+                        <h4>We Understand</h4>
+                        <p>We review your request and determine the appropriate support.</p>
+                    </div>
+                    <div class="step reveal">
+                        <div class="number">03</div>
+                        <h4>We Research &amp; Coordinate</h4>
+                        <p>We identify information, suppliers, resources, or processes required.</p>
+                    </div>
+                    <div class="step reveal">
+                        <div class="number">04</div>
+                        <h4>We Deliver</h4>
+                        <p>We complete the agreed work professionally and communicate the outcome.</p>
+                    </div>
+                    <div class="step reveal">
+                        <div class="number">05</div>
+                        <h4>We Build the Relationship</h4>
+                        <p>For ongoing needs, we continue supporting your business through long-term collaboration.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== WHO WE SERVE ===== -->
+        <section>
+            <div class="container">
+                <div class="text-center reveal">
+                    <span class="section-label">Who We Serve</span>
+                    <h2>Business Support for Different Needs</h2>
+                </div>
+                <div class="serve-grid">
+                    <div class="serve-item reveal"><h4>Individuals</h4><p>Sourcing, procurement, documentation, and other agreed business-related needs.</p></div>
+                    <div class="serve-item reveal"><h4>Entrepreneurs</h4><p>Practical support for operational tasks and sourcing opportunities.</p></div>
+                    <div class="serve-item reveal"><h4>Businesses</h4><p>Procurement, data, administrative, research, and documentation support.</p></div>
+                    <div class="serve-item reveal"><h4>Organisations</h4><p>Operational support for procurement, information, documentation, and administration.</p></div>
+                    <div class="serve-item reveal"><h4>Institutions</h4><p>Procurement-related activities, data, documentation, and other requirements.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== WHY US ===== -->
+        <section id="why-us">
+            <div class="container">
+                <div class="text-center reveal">
+                    <span class="section-label">Why Choose DV Group</span>
+                    <h2>A Partner Focused on How the Work Gets Done.</h2>
+                </div>
+                <div class="why-grid">
+                    <div class="why-item reveal"><div class="icon">🏅</div><h4>Professional &amp; Reliable</h4><p>Professionalism, responsibility, and attention to detail.</p></div>
+                    <div class="why-item reveal"><div class="icon">🌍</div><h4>Cross-Border Expertise</h4><p>Kenya–DRC procurement focus across both markets.</p></div>
+                    <div class="why-item reveal"><div class="icon">🔍</div><h4>Transparent Approach</h4><p>Clear information about the procurement or service process.</p></div>
+                    <div class="why-item reveal"><div class="icon">🔐</div><h4>Confidentiality</h4><p>Protecting business information, documents, and client data.</p></div>
+                    <div class="why-item reveal"><div class="icon">💡</div><h4>Practical Solutions</h4><p>Solutions that address real operational needs.</p></div>
+                    <div class="why-item reveal"><div class="icon">🤝</div><h4>Client-Focused Support</h4><p>Tailored support around the specific assignment.</p></div>
+                    <div class="why-item reveal"><div class="icon">⏱️</div><h4>Timely Execution</h4><p>We value deadlines, communication, and dependable execution.</p></div>
+                    <div class="why-item reveal"><div class="icon">📈</div><h4>Long-Term Partnerships</h4><p>A trusted support partner beyond one-off assignments.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PHILOSOPHY ===== -->
+        <section id="philosophy">
+            <div class="container">
+                <div class="philosophy-content reveal">
+                    <span class="section-label">Our Philosophy</span>
+                    <h2>Principles Before Shortcuts</h2>
+                    <p>At DV Group, we believe lasting success is built on strong principles, disciplined execution, and meaningful relationships.</p>
+                    <p>We do not believe in shortcuts that compromise quality or trust. Instead, we focus on understanding the client's needs, providing practical solutions, communicating clearly, and delivering our responsibilities professionally.</p>
+                    <p>Our methods will continue to evolve as technology, markets, and client needs change. Our principles will remain constant.</p>
+                </div>
+
+                <div class="values-grid">
+                    <div class="value-block reveal"><div class="icon">⚖️</div><h4>Integrity</h4><p>We do what is right, even when no one is watching.</p></div>
+                    <div class="value-block reveal"><div class="icon">⭐</div><h4>Excellence</h4><p>We are committed to quality in every assignment.</p></div>
+                    <div class="value-block reveal"><div class="icon">🚀</div><h4>Innovation</h4><p>Better and more efficient ways to solve business problems.</p></div>
+                    <div class="value-block reveal"><div class="icon">🤝</div><h4>Trust</h4><p>Honesty, professionalism, reliability, and consistent execution.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FINAL CTA ===== -->
+        <section class="cta-section" id="final-cta">
+            <div class="container reveal">
+                <h2>Have a Business Requirement?</h2>
+                <p>From procurement and cross-border sourcing to data, administration, research, and documentation — DV Group is ready to support your next requirement.</p>
+                <div class="btn-group">
+                    <a href="#contact" class="btn btn-accent">Request a Service</a>
+                    <a href="#contact" class="btn btn-light">Contact DV Group</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section id="contact">
+            <div class="container">
+                <div class="text-center reveal">
+                    <span class="section-label">Contact Us</span>
+                    <h2>Let's Work on Your Next Requirement</h2>
+                    <p class="section-subtitle center">Whether you need procurement support, cross-border sourcing, administrative assistance, data services, business research, or professional documentation, DV Group is ready to discuss your requirements.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <p>Reach out to us via email, phone, or WhatsApp. We're here to help.</p>
+                        <div class="detail"><span class="icon">📧</span> <span>info@dvgroup.com</span></div>
+                        <div class="detail"><span class="icon">📞</span> <span>+254 700 000 000</span></div>
+                        <div class="detail"><span class="icon">💬</span> <span>+254 700 000 000</span></div>
+                        <div class="detail" style="margin-top:16px;flex-direction:column;align-items:flex-start;gap:4px;">
+                            <span style="font-weight:600;">Business Hours</span>
+                            <span>Monday – Friday<br>8:00 AM – 8:00 PM</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-form reveal">
+                        <!-- Success Message -->
+                        <div id="formSuccess" class="form-message success" style="display:none;">
+                            <strong>✅ Request Submitted Successfully</strong><br>
+                            Thank you for contacting DV Group. We have received your request and will review it.
+                        </div>
+                        <!-- Error Message -->
+                        <div id="formError" class="form-message error" style="display:none;">
+                            <strong>❌ Error</strong><br>
+                            There was a problem sending your message. Please try emailing us directly at info@dvgroup.com
+                        </div>
+
+                        <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+                            <!-- Replace YOUR_FORM_ID with your Formspree endpoint -->
+                            <!-- Or remove action and use mailto: or a different service -->
+                            
+                            <div class="form-group">
+                                <label for="full_name">Full Name <span class="required">*</span></label>
+                                <input type="text" id="full_name" name="full_name" required autocomplete="name">
+                                <span class="error-text" id="full_name_error" style="display:none;">Please enter your full name.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="company">Company / Organisation</label>
+                                <input type="text" id="company" name="company" autocomplete="organization">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" required autocomplete="email">
+                                <span class="error-text" id="email_error" style="display:none;">Please enter a valid email address.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone / WhatsApp <span class="required">*</span></label>
+                                <input type="tel" id="phone" name="phone" required autocomplete="tel">
+                                <span class="error-text" id="phone_error" style="display:none;">Please enter a valid phone number.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="country">Country <span class="required">*</span></label>
+                                <input type="text" id="country" name="country" required autocomplete="country-name">
+                                <span class="error-text" id="country_error" style="display:none;">Please enter your country.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service">Service Required <span class="required">*</span></label>
+                                <select id="service" name="service" required>
+                                    <option value="">Select a service...</option>
+                                    <option value="Procurement Support">Procurement Support</option>
+                                    <option value="Cross-Border Procurement">Cross-Border Procurement</option>
+                                    <option value="Data Entry & Data Management">Data Entry &amp; Data Management</option>
+                                    <option value="Data Annotation & AI Support">Data Annotation &amp; AI Support</option>
+                                    <option value="Administrative & Virtual Assistance">Administrative &amp; Virtual Assistance</option>
+                                    <option value="Business Research & Documentation">Business Research &amp; Documentation</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                                <span class="error-text" id="service_error" style="display:none;">Please select a service.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message / Requirement <span class="required">*</span></label>
+                                <textarea id="message" name="message" required></textarea>
+                                <span class="error-text" id="message_error" style="display:none;">Please describe your requirement.</span>
+                            </div>
+
+                            <button type="submit" name="submit_request" class="btn btn-primary" id="submitBtn">
+                                Submit Request
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==========================================
+    FOOTER
+    ========================================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <img src="dv.png" alt="DV Group Logo">
+                    </a>
+                    <p>Building Solutions. Creating Value. Inspiring Growth.</p>
+                    <p style="margin-top:12px;font-size:0.85rem;color:rgba(255,255,255,0.4);">Professional Business Solutions | Procurement | Kenya ↔ DRC Sourcing | Data | Administration | Research | Documentation</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#cross-border">Kenya ↔ DRC</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#why-us">Why Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Procurement</a></li>
+                        <li><a href="#services">Cross-Border Sourcing</a></li>
+                        <li><a href="#services">Data Services</a></li>
+                        <li><a href="#services">AI Data</a></li>
+                        <li><a href="#services">Administrative Support</a></li>
+                        <li><a href="#services">Research &amp; Documentation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📧 info@dvgroup.com</li>
+                        <li>📞 +254 700 000 000</li>
+                        <li>💬 +254 700 000 000</li>
+                        <li style="margin-top:8px;font-size:0.85rem;color:rgba(255,255,255,0.5);">Mon – Fri · 8:00 AM – 8:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="bottom">
+                <span>&copy; 2026 DV Group. All Rights Reserved.</span>
+                <span>
+                    <a href="#" onclick="event.preventDefault();document.getElementById('privacyModal').style.display='block';">Privacy Policy</a>
+                    <a href="#" onclick="event.preventDefault();document.getElementById('termsModal').style.display='block';">Terms &amp; Conditions</a>
+                    <span class="credit">| Empowered by <strong>Kabeya Tech Group</strong></span>
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+    PRIVACY & TERMS MODALS
+    ========================================== -->
+    <div id="privacyModal" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.6);z-index:9999;padding:40px 24px;overflow-y:auto;" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+        <div style="max-width:700px;margin:40px auto;background:#fff;padding:40px;border-radius:var(--radius-lg);position:relative;">
+            <button onclick="document.getElementById('privacyModal').style.display='none';" 
+                    style="position:absolute;top:16px;right:20px;font-size:2rem;background:none;border:none;cursor:pointer;padding:8px 12px;border-radius:var(--radius-sm);"
+                    aria-label="Close privacy policy">
+                &times;
+            </button>
+            <h2 id="privacy-title">Privacy Policy</h2>
+            <p style="color:var(--text-muted);margin-top:12px;">DV Group respects your privacy. This policy explains how we handle your information.</p>
+            <ul style="margin-top:16px;list-style:disc;padding-left:20px;color:var(--text-muted);">
+                <li>We collect contact information (name, email, phone, company) only when submitted via our request form.</li>
+                <li>We use this information solely to respond to your inquiry or service request.</li>
+                <li>We do not share, sell, or rent your personal information to third parties.</li>
+                <li>We implement reasonable security measures to protect your data.</li>
+                <li>This website does not use cookies for tracking or analytics.</li>
+                <li>By using this website, you consent to this policy.</li>
+            </ul>
+            <p style="margin-top:16px;color:var(--text-muted);font-size:0.9rem;">Last updated: 2026</p>
+        </div>
+    </div>
+
+    <div id="termsModal" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.6);z-index:9999;padding:40px 24px;overflow-y:auto;" role="dialog" aria-modal="true" aria-labelledby="terms-title">
+        <div style="max-width:700px;margin:40px auto;background:#fff;padding:40px;border-radius:var(--radius-lg);position:relative;">
+            <button onclick="document.getElementById('termsModal').style.display='none';" 
+                    style="position:absolute;top:16px;right:20px;font-size:2rem;background:none;border:none;cursor:pointer;padding:8px 12px;border-radius:var(--radius-sm);"
+                    aria-label="Close terms and conditions">
+                &times;
+            </button>
+            <h2 id="terms-title">Terms &amp; Conditions</h2>
+            <p style="color:var(--text-muted);margin-top:12px;">Please read these terms carefully before using this website or submitting a request.</p>
+            <ul style="margin-top:16px;list-style:disc;padding-left:20px;color:var(--text-muted);">
+                <li>All services are provided based on the information submitted by the client.</li>
+                <li>DV Group does not guarantee specific outcomes and is not liable for third-party actions.</li>
+                <li>Service requests are reviewed, and DV Group reserves the right to accept or decline any request.</li>
+                <li>All communications and submitted information are treated confidentially.</li>
+                <li>By using this website, you agree to these terms.</li>
+                <li>These terms are governed by the laws of Kenya.</li>
+            </ul>
+            <p style="margin-top:16px;color:var(--text-muted);font-size:0.9rem;">Last updated: 2026</p>
+        </div>
+    </div>
+
+    <!-- ==========================================
+    JAVASCRIPT
+    ========================================== -->
+    <script>
+        (function() {
+            'use strict';
+
+            // ---- Header scroll ----
+            const header = document.getElementById('header');
+            let scrollTimeout;
+
+            window.addEventListener('scroll', function() {
+                if (scrollTimeout) {
+                    window.cancelAnimationFrame(scrollTimeout);
+                }
+                
+                scrollTimeout = window.requestAnimationFrame(function() {
+                    const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+                    header.classList.toggle('scrolled', currentScroll > 50);
+                });
+            }, { passive: true });
+
+            // ---- Mobile menu ----
+            const hamburger = document.getElementById('hamburger');
+            const navLinks = document.getElementById('navLinks');
+            let menuOpen = false;
+
+            hamburger.addEventListener('click', function() {
+                menuOpen = !menuOpen;
+                navLinks.classList.toggle('open');
+                hamburger.classList.toggle('open');
+                hamburger.setAttribute('aria-expanded', menuOpen);
+                
+                if (menuOpen) {
+                    const firstLink = navLinks.querySelector('a');
+                    if (firstLink) setTimeout(function() { firstLink.focus(); }, 100);
+                }
+            });
+
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape' && menuOpen) {
+                    menuOpen = false;
+                    navLinks.classList.remove('open');
+                    hamburger.classList.remove('open');
+                    hamburger.setAttribute('aria-expanded', 'false');
+                    hamburger.focus();
+                }
+            });
+
+            document.querySelectorAll('.nav-links a').forEach(function(link) {
+                link.addEventListener('click', function() {
+                    if (menuOpen) {
+                        menuOpen = false;
+                        navLinks.classList.remove('open');
+                        hamburger.classList.remove('open');
+                        hamburger.setAttribute('aria-expanded', 'false');
+                    }
+                });
+            });
+
+            // ---- Active nav link on scroll ----
+            const sections = document.querySelectorAll('section[id], .hero');
+            const navLinksAll = document.querySelectorAll('.nav-links a:not(.nav-cta a)');
+
+            function updateActiveLink() {
+                let current = '';
+                const scrollPos = window.pageYOffset + 120;
+                
+                sections.forEach(function(section) {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.offsetHeight;
+                    if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinksAll.forEach(function(link) {
+                    link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+                });
+            }
+
+            window.addEventListener('scroll', updateActiveLink, { passive: true });
+            window.addEventListener('load', updateActiveLink);
+
+            // ---- Reveal on scroll ----
+            const revealElements = document.querySelectorAll('.reveal');
+            let revealObserver;
+
+            if ('IntersectionObserver' in window) {
+                revealObserver = new IntersectionObserver(function(entries) {
+                    entries.forEach(function(entry) {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                        }
+                    });
+                }, { 
+                    threshold: 0.1,
+                    rootMargin: '0px 0px -50px 0px'
+                });
+
+                revealElements.forEach(function(el) {
+                    revealObserver.observe(el);
+                });
+            } else {
+                revealElements.forEach(function(el) {
+                    el.classList.add('visible');
+                });
+            }
+
+            // ---- Form handling ----
+            const form = document.getElementById('contactForm');
+            const submitBtn = document.getElementById('submitBtn');
+            const formSuccess = document.getElementById('formSuccess');
+            const formError = document.getElementById('formError');
+            let isSubmitting = false;
+
+            if (form) {
+                // Real-time validation feedback
+                const inputs = form.querySelectorAll('input, select, textarea');
+                inputs.forEach(function(input) {
+                    input.addEventListener('blur', function() {
+                        validateField(input);
+                    });
+                    input.addEventListener('input', function() {
+                        if (input.classList.contains('error')) {
+                            validateField(input);
+                        }
+                    });
+                });
+
+                function validateField(field) {
+                    const errorId = field.id + '_error';
+                    const errorEl = document.getElementById(errorId);
+                    let isValid = true;
+                    let errorMsg = '';
+
+                    if (field.hasAttribute('required') && !field.value.trim()) {
+                        isValid = false;
+                        errorMsg = field.id === 'email' ? 'Please enter your email address.' :
+                                  field.id === 'phone' ? 'Please enter your phone number.' :
+                                  field.id === 'service' ? 'Please select a service.' :
+                                  field.id === 'message' ? 'Please describe your requirement.' :
+                                  'This field is required.';
+                    }
+
+                    if (field.type === 'email' && field.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value.trim())) {
+                        isValid = false;
+                        errorMsg = 'Please enter a valid email address.';
+                    }
+
+                    if (field.id === 'phone' && field.value.trim() && !/^[\d\s+()-]{7,20}$/.test(field.value.trim())) {
+                        isValid = false;
+                        errorMsg = 'Please enter a valid phone number.';
+                    }
+
+                    if (!isValid) {
+                        field.classList.add('error');
+                        if (errorEl) {
+                            errorEl.textContent = errorMsg;
+                            errorEl.style.display = 'block';
+                        }
+                    } else {
+                        field.classList.remove('error');
+                        if (errorEl) {
+                            errorEl.style.display = 'none';
+                        }
+                    }
+
+                    return isValid;
+                }
+
+                form.addEventListener('submit', function(e) {
+                    if (isSubmitting) {
+                        e.preventDefault();
+                        return;
+                    }
+
+                    // Validate all fields
+                    let hasError = false;
+                    const requiredFields = form.querySelectorAll('[required]');
+                    requiredFields.forEach(function(field) {
+                        if (!validateField(field)) {
+                            hasError = true;
+                        }
+                    });
+
+                    if (hasError) {
+                        e.preventDefault();
+                        const firstError = form.querySelector('.error');
+                        if (firstError) firstError.focus();
+                        return;
+                    }
+
+                    // Show loading state
+                    isSubmitting = true;
+                    submitBtn.disabled = true;
+                    submitBtn.classList.add('loading');
+                    submitBtn.textContent = 'Submitting...';
+
+                    // Hide any previous messages
+                    formSuccess.style.display = 'none';
+                    formError.style.display = 'none';
+
+                    // Let the form submit normally
+                    // The success/error will be shown based on Formspree's response
+                });
+            }
+
+            // ---- Modal keyboard support ----
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    const modals = document.querySelectorAll('#privacyModal, #termsModal');
+                    modals.forEach(function(modal) {
+                        if (modal.style.display === 'block') {
+                            modal.style.display = 'none';
+                        }
+                    });
+                }
+            });
+
+            document.querySelectorAll('#privacyModal, #termsModal').forEach(function(modal) {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === modal) {
+                        modal.style.display = 'none';
+                    }
+                });
+            });
+
+            // ---- Show success message if URL has ?success parameter ----
+            if (window.location.search.includes('success=true')) {
+                const successMsg = document.getElementById('formSuccess');
+                if (successMsg) {
+                    successMsg.style.display = 'block';
+                }
+                // Clean URL
+                if (window.history && window.history.replaceState) {
+                    window.history.replaceState({}, document.title, window.location.pathname);
+                }
+            }
+
+            // ---- Show error message if URL has ?error parameter ----
+            if (window.location.search.includes('error=true')) {
+                const errorMsg = document.getElementById('formError');
+                if (errorMsg) {
+                    errorMsg.style.display = 'block';
+                }
+                // Reset button state
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.classList.remove('loading');
+                    submitBtn.textContent = 'Submit Request';
+                    isSubmitting = false;
+                }
+            }
+
+        })();
+    </script>
+
+</body>
+</html>
